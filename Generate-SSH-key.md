@@ -50,7 +50,7 @@ Enter same passphrase again: [Type passphrase again]
 
 ### Windows
 
-- Open Git Bash (Click [here](https://git-scm.com/download/win) if you don't have it installed already.
+- Open Git Bash (Click [here](https://git-scm.com/download/win) if you don't have it installed already).
 
 - Paste the text below, substituting in your email address.
 
