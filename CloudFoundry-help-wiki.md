@@ -2,7 +2,7 @@
 
 This wiki is a composition of snippets which will help you work with the Covisint PaaS (based out of Cloud Foundry). The snippets in this wiki will help quickly deploy and manage your application on the Covisint PaaS.
 
-Go to the [`pages`](pages) of this wiki to see all the various tutorial that will help you work with Cloud Foundry. We are continously adding more tutorials so come back periodically.
+Go to the [`index page`](CF-index-page) of this wiki to see all the various tutorial that will help you work with Cloud Foundry. We are continuously adding more tutorials so come back periodically.
 
 ### Cloud Foundry API Endpoints
 
