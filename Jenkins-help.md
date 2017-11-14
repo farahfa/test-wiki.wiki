@@ -140,7 +140,7 @@ ___IMPORTANT_____:__ _You must ```Check out to a sub-directory``` on all the con
 
 ### Guide to build a pipeline
 
-If you need guidance on how to build a pipeline, you may view the guide that contains a sample pipeline. To view the guide click [here](new-jenkins-pipeline-setup-help).
+If you need guidance on how to build a pipeline, you may view the guide that contains a sample pipeline. To view the guide click [here](Jenkins-pipeline-setup-help).
 
 --------------------------
 
