@@ -1,18 +1,5 @@
 ## Welcome to Covisint PaaS !!!
 
-This wiki is a composition of snippets which will help you work with the Covisint PaaS (based out of Cloud Foundry). The snippets in this wiki will help quickly deploy and manage your application on the Covisint PaaS.
-
-We are continuously adding more tutorials so come back periodically.
-
-### Cloud Foundry API Endpoints
-
-Environment|API Endpoint|UAA Endpoint
-----|----|----
-**Covisint Non-Prod**|api.sys.np.covapp.io|uaa.sys.np.covisintrnd.com
-**Virginia (US1) Production**|api.sys.us1.covapp.io|uaa.sys.us1.covapp.io
-**Frankfurt (EU1) Production**|api.sys.eu1.covapp.io|uaa.sys.eu1.covapp.io
-**China (AP1) Production**|api.sys.ap1.covapp.io|uaa.sys.ap1.covapp.io
-
 Contents
 --------
 
@@ -30,3 +17,16 @@ Contents
 -  [12. Adding Covisint SSO to CF app](12.-Adding-Covisint-SSO-to-CF-app)
 -  [13. Change user password](13.-Change-user-password)
 -  [14. Change application routes](14.-Change-application-routes)
+
+This wiki is a composition of snippets which will help you work with the Covisint PaaS (based out of Cloud Foundry). The snippets in this wiki will help quickly deploy and manage your application on the Covisint PaaS.
+
+We are continuously adding more tutorials so come back periodically.
+
+### Cloud Foundry API Endpoints
+
+Environment|API Endpoint|UAA Endpoint
+----|----|----
+**Covisint Non-Prod**|api.sys.np.covapp.io|uaa.sys.np.covisintrnd.com
+**Virginia (US1) Production**|api.sys.us1.covapp.io|uaa.sys.us1.covapp.io
+**Frankfurt (EU1) Production**|api.sys.eu1.covapp.io|uaa.sys.eu1.covapp.io
+**China (AP1) Production**|api.sys.ap1.covapp.io|uaa.sys.ap1.covapp.io
