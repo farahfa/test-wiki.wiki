@@ -31,4 +31,4 @@ If you need help with Git and/or Gitlab, click [here](Gitlab-home).
 
 ### CloudFoundry
 
-If you need help to get started with CloudFoundry, click [here](https://git.covisintrnd.com/platform-services/cloudfoundry-user-docs/wikis/Home).
+If you need help to get started with CloudFoundry, click [here](CloudFoundry-help-wiki).
