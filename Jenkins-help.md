@@ -174,7 +174,7 @@ There are other scripts that can handle exporting multiple jobs at the same time
 If your job is stuck on "__Build Queue__" like shown in Figure 2 this is most likely due to not configuring the job to run on a specific [label](#labels).
 
 
-![Sidebar](/uploads/1bc3df33734ee1cd54ab3f6185d1001e/Sidebar.png)
+![Sidebar](https://i.imgur.com/iNXnIEi.png)
 
 ___Figure 2_:__ _Build Queue shown on Jenkins' main page (left) and inside the job's page (right)_.
 
