@@ -27,7 +27,7 @@ Important information about Sonatype Nexus is found [here](nexus-user-wiki).
 
 ### Git and Gitlab
 
-If you need help with Git and/or Gitlab, click [here](http://git.covisintrnd.com/developer-services/covs-gitlab/wikis/home).
+If you need help with Git and/or Gitlab, click [here](Gitlab-home).
 
 ### CloudFoundry
 
