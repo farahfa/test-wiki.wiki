@@ -57,7 +57,7 @@ As long as you have committed your work (or in many cases even added it with <co
 
 See [on undoing, fixing, or removing commits in git](Sausage-making) if you want to fix a particular problematic commit or commits, as opposed to attempting to locate lost data.
 
-When attempting to find your lost commits, first make sure you will not lose any current work. You should commit or stash your current work before performing any recovery efforts that might destroy your current work and perhaps take backups of it (see [[Ngplt:git:Best_practices#Backup | Backups]] below). After finding the commits you can reset, rebase, cherry-pick, merge, or otherwise do what is necessary to get the commit history and work tree you desire.
+When attempting to find your lost commits, first make sure you will not lose any current work. You should commit or stash your current work before performing any recovery efforts that might destroy your current work and perhaps take backups of it (see [Backups](git-best-practices#backups) below). After finding the commits you can reset, rebase, cherry-pick, merge, or otherwise do what is necessary to get the commit history and work tree you desire.
 
 There are three places where "lost" changes can be hiding. They might be in the reflog (<code>git log -g</code>), they might be in lost&found (<code>git fsck --unreachable</code>), or they might have been stashed (<code>git stash list</code>).
 
