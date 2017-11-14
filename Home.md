@@ -19,11 +19,11 @@ Important information about Sonatype Nexus is found [here](nexus-user-wiki).
 
 ### Jenkins
 
-- For integrating Gitlab CI features and auto-building with Jenkins, click [here](http://git.covisintrnd.com/developer-services/covs-jenkins/wikis/gitlab-plugin).
+- For integrating Gitlab CI features and auto-building with Jenkins, click [here](https://github.com/jenkinsci/gitlab-plugin/blob/master/README.md).
 
 - For list of available plugins in Jenkins, click [here](Jenkins-plugins).
 
-- For general Jenkins help, click [here](http://git.covisintrnd.com/developer-services/covs-jenkins/wikis/jenkins-help).
+- For general Jenkins help, click [here](Jenkins-help).
 
 ### Git and Gitlab
 
