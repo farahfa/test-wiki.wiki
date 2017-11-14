@@ -15,7 +15,7 @@ Contents
 
 ### Nexus
 
-Important information about Sonatype Nexus is found [here](nexus).
+Important information about Sonatype Nexus is found [here](nexus-user-wiki).
 
 ### Jenkins
 
