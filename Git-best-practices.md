@@ -19,7 +19,7 @@ Best Practices vary from environment to environment, and there is no One True An
 
 Useful Git Commands
 -------------------
-A page full of useful git commands to go over (or even to refresh your memory) is found [here](useful-git-commands).
+A page full of useful git commands to go over (or even to refresh your memory) is found [here](Useful-Git-commands).
 
 Branches and Tags
 -----------------
