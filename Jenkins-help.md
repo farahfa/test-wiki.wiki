@@ -89,12 +89,12 @@ ___IMPORTANT_____:__ _Also make sure you use Jenkins (SSH for Gitlab)_.
 
 Your SCM should look something like this:
 
-![Screen_Shot_2015-12-07_at_11.19.23_AM](/uploads/9e0512cb1a0be2dda9e4846315d84a85/Screen_Shot_2015-12-07_at_11.19.23_AM.png)
+![SCM](https://i.imgur.com/pwXjKZh.png)
 
 #### Labels
 It's important to note that when you create a job that you enable "_Restrict where this project can be run_" as shown in Figure 1 otherwise your job won't build instead it will just be stuck in the build queue forever.
 
-![labels1](/uploads/da9aba3265f57e197a1179e8768bf95d/labels1.png)
+![Labels1](https://i.imgur.com/Gh8wuQU.png)
 
 ___Figure 1_:__ _By default "Restrict where this project can be run" is unchecked (shown above) this is what it would look like when checked (shown below)_.
 
@@ -102,13 +102,13 @@ ___Figure 1_:__ _By default "Restrict where this project can be run" is unchecke
 
 ___NOTE_____:__ _Due to a small bug in Jenkins you need to make sure there isn't an extra space at the end of the label as it will not recognize it properly (shown in Figure 1a). If you've configured it correctly you will see "__Label is serviced by no nodes and 1 cloud__" as shown in Figure 1b_.
 
-![Labels2](/uploads/8d4fc3118f146919cf259afc02fc6dbd/Labels2.png)
+![Labels2](https://i.imgur.com/mGoPxkj.png)
 
 ___Figure 1a_:__ _Space in front of the label causes it not to recognize the label_.
 
 <br><br>
 
-![Labels3](/uploads/02ba9f8c8b797cdfd087da7bb5689c83/Labels3.png)
+![Labels3](https://i.imgur.com/Wpez3hU.png)
 
 ___Figure 1b_:__ _If the label is configured correctly you will see something similar to this_.
 
