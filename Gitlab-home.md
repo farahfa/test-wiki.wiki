@@ -5,7 +5,7 @@ To learn more on how to use Gitlab please click [here](https://gitlab.com/help).
 
 How to generate SSH key
 --------------------------
-To learn how to generate an SSH key, please click [here](generate-ssh-key).
+To learn how to generate an SSH key, please click [here](Generate-ssh-key).
 
 Git Best Practices
 ------------------
