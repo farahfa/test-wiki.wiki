@@ -81,7 +81,7 @@ ___NOTE_____:__ _There are 2 locations to choose from as of today (03/05/17)_:
 --------------------------
 
 ### Basics on creating a job that interacts with Gitlab
-Please follow this [link](gitlab-plugin) to view the basics on creating a job that pulls a project from Gitlab and enables auto-building when a push is made onto a that particular project.
+Please follow this [link](https://github.com/jenkinsci/gitlab-plugin/blob/master/README.md) to view the basics on creating a job that pulls a project from Gitlab and enables auto-building when a push is made onto a that particular project.
 
 ___IMPORTANT_____:__ _Make sure that you use the SSH link in gitlab to pull the project and_ ___not___ _the HTTP link_.
 
